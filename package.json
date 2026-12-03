@@ -1,0 +1,24 @@
+{
+  "name": "gmu-blockchain-result-verification",
+  "version": "1.0.0",
+  "description": "GM University - Blockchain-Based Student Examination Result Verification System",
+  "main": "server/server.js",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "compile:contract": "npx hardhat compile",
+    "deploy:contract": "npx hardhat run scripts/deploy.js --network localhost",
+    "node:hardhat": "npx hardhat node",
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "seed": "cd server && node scripts/seed.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["blockchain", "solidity", "ethereum", "university", "result-verification", "hardhat", "react"],
+  "author": "GM University Examination Department",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "concurrently": "^8.2.2",
+    "hardhat": "^2.19.4"
+  }
+}

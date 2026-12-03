@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100 min-h-screen antialiased;
+  }
+}
+
+/* Print CSS optimization for PDF Certificates */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .certificate-box {
+    box-shadow: none !important;
+    border: 2px solid #1e3a8a !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+}
